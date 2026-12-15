@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kotoha</title>
+<meta name="description" content="時計・カレンダー・天気・PC の使用状況などを、Windows 11 のタスクバーの空いているところに小さく表示するアプリ。">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<!-- 下書き: 動画・スクリーンショット・Store ID が揃うまでは仮の枠を出している。揃ったら「差し替え」と書いたところを直す。 -->
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="">Kotoha</a>
+  <nav><a href="./" aria-current="page">紹介</a><a href="manual.html">使い方</a><a href="privacy.html">プライバシーポリシー</a></nav>
+</div></header>
+
+<main>
+<div class="hero">
+  <img src="assets/icon.png" alt="Kotoha のアイコン">
+  <div>
+    <h1>Kotoha</h1>
+    <p class="lead">時計・カレンダー・天気・PC の使用状況などを、タスクバーの空いているところに小さく表示します。</p>
+  </div>
+</div>
+
+<p>Windows 11 のタスクバーは、アイコンが少ないと右側が空いたままになります。Kotoha は、その空いているところに時計や天気、CPU・GPU・NPU の使用状況などを小さく並べます。クリックすると、その項目の詳しい表示が開きます。</p>
+
+<h2>動画で見る</h2>
+<!-- 差し替え: assets/trailer-ja.mp4 と assets/trailer-poster-ja.jpg を置いたら、下の <video> のコメントを外し、.placeholder の figure を消す。秒数は figcaption に書く。
+<figure>
+  <video class="trailer" controls preload="none" playsinline poster="assets/trailer-poster-ja.jpg" width="1920" height="1080">
+    <source src="assets/trailer-ja.mp4" type="video/mp4">
+  </video>
+  <figcaption>タスクバーに表示する様子と、Canopy (◯◯ 秒、音楽あり)</figcaption>
+</figure>
+-->
+<figure>
+  <div class="placeholder">トレイラーは準備中です</div>
+</figure>
+
+<h2>スクリーンショット</h2>
+<!-- 差し替え: assets/shots/ に 1280×720 の JPG、assets/shots/full/ に原寸の JPG を置いたら、下のギャラリーのコメントを外し、.placeholder を消す。撮るものは docs/store-listing.md の「スクリーンショット」。
+<div class="gallery">
+  <figure><a href="assets/shots/full/1-taskbar.jpg"><img src="assets/shots/1-taskbar.jpg" alt="タスクバーの空いているところに、天気や PC の使用状況を表示します" width="1280" height="720" loading="lazy"></a><figcaption>タスクバーの空いているところに、天気や PC の使用状況を表示します</figcaption></figure>
+  <figure><a href="assets/shots/full/2-canopy.jpg"><img src="assets/shots/2-canopy.jpg" alt="選んだモジュールを並べた画面「Canopy」を開けます" width="1280" height="720" loading="lazy"></a><figcaption>選んだモジュールを並べた画面「Canopy」を開けます</figcaption></figure>
+  <figure><a href="assets/shots/full/3-weather.jpg"><img src="assets/shots/3-weather.jpg" alt="天気は気象庁の府県天気予報。地域を選ぶだけで、登録は要りません" width="1280" height="720" loading="lazy"></a><figcaption>天気は気象庁の府県天気予報。地域を選ぶだけで、登録は要りません</figcaption></figure>
+  <figure><a href="assets/shots/full/4-hwmonitor.jpg"><img src="assets/shots/4-hwmonitor.jpg" alt="CPU・GPU・NPU・メモリの使用状況を、追加のドライバーなしで表示します" width="1280" height="720" loading="lazy"></a><figcaption>CPU・GPU・NPU・メモリの使用状況を、追加のドライバーなしで表示します</figcaption></figure>
+  <figure><a href="assets/shots/full/5-nowplaying.jpg"><img src="assets/shots/5-nowplaying.jpg" alt="再生中の曲と、再生音のスペクトラムを表示します" width="1280" height="720" loading="lazy"></a><figcaption>再生中の曲と、再生音のスペクトラムを表示します</figcaption></figure>
+  <figure><a href="assets/shots/full/6-settings.jpg"><img src="assets/shots/6-settings.jpg" alt="タスクバーと Canopy に出すものを、それぞれ選べます" width="1280" height="720" loading="lazy"></a><figcaption>タスクバーと Canopy に出すものを、それぞれ選べます</figcaption></figure>
+</div>
+-->
+<div class="placeholder">スクリーンショットは準備中です</div>
+
+<h2>主な機能</h2>
+<div class="features">
+  <div><h3>タスクバーの空きに表示</h3><p>標準のアイコンと重ならないように並びます。右寄り・左寄りなど置き場所を選べ、空きが足りないときは後ろの項目から省きます。</p></div>
+  <div><h3>クリックで詳しく</h3><p>表示をクリックすると、その項目の詳しい表示が開きます。右クリックで、選んだ項目を横に並べた画面「Canopy」も開けます。</p></div>
+  <div><h3>天気は気象庁から</h3><p>気象庁の府県天気予報をそのまま表示します。位置情報は使わず、地域を選ぶだけ。登録は要りません。</p></div>
+  <div><h3>HW モニター</h3><p>CPU・メモリ・GPU・NPU の使用率、クロック、VRAM、GPU の温度と電力。管理者の権限や追加のドライバーなしで取れる値だけを表示します。</p></div>
+  <div><h3>音楽とスペクトラム</h3><p>再生中の曲とアートワーク(長い曲名は流して表示)、再生音のスペクトラム。マイクは使いません。</p></div>
+  <div><h3>暮らしの情報</h3><p>1週間カレンダー(日本の祝日)、月齢、ポモドーロタイマー、電力の使用率、暑さ指数、地震情報、ネットの速さ。</p></div>
+  <div><h3>見た目を選ぶ</h3><p>時計の 4 つの表示、書体、配色、Canopy の背景色と透明度。ちらつきまで再現したニキシー管メーターも置けます。</p></div>
+</div>
+
+<h2>データの出典</h2>
+<div class="table-wrap"><table>
+  <tr><th>天気予報・地震情報</th><td>出典：気象庁ホームページ。発表されたものをそのまま表示します。地震情報は震度速報・震源・震度に関する情報で、緊急地震速報ではありません。</td></tr>
+  <tr><th>電力の使用率</th><td>出典：電力広域的運営推進機関。公開されている需要と供給力から、Kotoha が使用率を計算しています。</td></tr>
+  <tr><th>暑さ指数</th><td>出典：環境省熱中症予防情報サイト。段階(危険・厳重警戒・警戒・注意・ほぼ安全)は、値をもとに Kotoha が判定しています。</td></tr>
+</table></div>
+<p>天気・電力・暑さ指数・地震は日本国内の情報です。これらのモジュールは、オンにしたときだけ通信します。</p>
+
+<h2>動作環境</h2>
+<ul>
+  <li>Windows 11</li>
+  <li>x64 / ARM64</li>
+  <li>HW モニターで表示できる項目は PC によって違います(GPU の温度と電力は、NVIDIA の GPU か、Windows が値を出している GPU のみ。NPU は Windows が認識している NPU のみ)</li>
+</ul>
+
+<h2>入手方法</h2>
+<p>無料、広告なし、アプリ内課金なし。Microsoft Store から入手できます。</p>
+<!-- 差し替え: Store ID(9 から始まる 12 文字)が分かったら、href の XXXXXXXXXXXX を置き換えてコメントを外し、下の「準備中」の段落を消す。
+<p><a class="store" href="https://apps.microsoft.com/detail/XXXXXXXXXXXX">Microsoft Store で入手</a></p>
+-->
+<p>(Microsoft Store での公開は準備中です)</p>
+
+<h2>プライバシー</h2>
+<p>Kotoha は情報を収集・送信しません。通信するのは、天気・地震情報・電力の使用率・暑さ指数のモジュールが公開データを取りに行くときだけです。詳しくは<a href="privacy.html">プライバシーポリシー</a>(<a href="privacy-en.html">English</a>)をご覧ください。</p>
+
+<h2 id="contact">お問い合わせ</h2>
+<p>ご質問や不具合のご報告は <a href="https://github.com/berukichi/Kotoha-site/issues">GitHub の Issues</a> へどうぞ。</p>
+
+<section lang="en">
+<h2 id="en">English</h2>
+<p>Kotoha shows the clock, a calendar, the weather, your PC's CPU, GPU and NPU usage and more in small displays in the empty part of the Windows 11 taskbar. Click one for a larger view, or right-click to open Canopy, with the modules you choose side by side. Weather forecasts and earthquake reports come from the Japan Meteorological Agency (Source: JMA website); power grid usage and heat index levels are calculated by Kotoha from data published by OCCTO and the Ministry of the Environment. These modules cover Japan only. Free, no ads, no in-app purchases. The app collects nothing; it goes online only to download that public data (<a href="privacy-en.html">privacy policy</a>).</p>
+<!-- 差し替え: 英語版のトレイラーが届いたら、コメントを外して .placeholder を消す。
+<figure>
+  <video class="trailer" controls preload="none" playsinline poster="assets/trailer-poster-en.jpg" width="1920" height="1080">
+    <source src="assets/trailer-en.mp4" type="video/mp4">
+  </video>
+  <figcaption>Kotoha on the taskbar, and Canopy (◯◯ seconds, with music)</figcaption>
+</figure>
+-->
+<figure>
+  <div class="placeholder">Trailer coming soon</div>
+</figure>
+<p>For questions or bug reports, please <a href="https://github.com/berukichi/Kotoha-site/issues">open an issue on GitHub</a>.</p>
+</section>
+</main>
+
+<footer class="site-footer"><div class="inner">
+  <span>© 2026 berukichi</span>
+  <a href="manual.html">使い方</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="https://github.com/berukichi/Kotoha-site/issues">お問い合わせ</a>
+</div></footer>
+<script src="assets/lightbox.js" defer></script>
+</body>
+</html>

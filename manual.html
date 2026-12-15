@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kotoha の使い方</title>
+<meta name="description" content="Kotoha の操作方法と設定の説明。">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="">Kotoha</a>
+  <nav><a href="./">紹介</a><a href="manual.html" aria-current="page">使い方</a><a href="privacy.html">プライバシーポリシー</a></nav>
+</div></header>
+
+<main>
+<h1>使い方</h1>
+<p class="lead">Kotoha は通知領域に常駐して、タスクバーの空いているところに小さな表示を並べます。</p>
+
+<h2 id="start">はじめに</h2>
+<p>初めて起動すると設定画面が開き、タスクバーに天気と HW モニターの表示が出ます。出すものは設定画面の「モジュール」で選びます。</p>
+
+<h2 id="taskbar">タスクバーの表示</h2>
+<div class="table-wrap"><table>
+  <tr><th>クリック</th><td>そのモジュールの詳しい表示が開きます。設定の「タスクバーの表示をクリックしたとき」で、Canopy を開くようにもできます。</td></tr>
+  <tr><th>右クリック</th><td>「Canopy を開く」と設定のメニューが出ます。</td></tr>
+  <tr><th>空きが足りないとき</th><td>後ろのものから表示を省きます。1 つも入らないときや、タスクバーが縦置きのときは、アイコンだけのボタンになります。</td></tr>
+</table></div>
+<p>通知領域のアイコンからも、設定を開いたり Kotoha を終了したりできます。</p>
+
+<h2 id="canopy">Canopy</h2>
+<p>選んだモジュールを横に並べて表示する画面です。設定の「モジュール」で「Canopy」にチェックを入れたものが並びます。背景色と不透明度は「見た目」で変えられます。</p>
+
+<h2 id="settings">設定</h2>
+<div class="table-wrap"><table>
+  <tr><th>表示する場所</th><td>左端、標準のアイコンの左隣、標準のアイコンの右隣、右端(通知領域の隣)、タスクバーの真ん中から選びます。</td></tr>
+  <tr><th>ほかのモニター</th><td>ほかのモニターのタスクバーにも表示できます。</td></tr>
+  <tr><th>モジュール</th><td>モジュールごとに「Canopy」と「タスクバー」に出すかを選び、矢印で並び順を変えます。モジュールごとの細かい設定(表示の形式など)は、行の下の折りたたみにあります。</td></tr>
+  <tr><th>HW モニター</th><td>表示する GPU と NPU、更新の間隔、タスクバーと Canopy に出す項目を選びます。この PC で取れない項目は出ません。</td></tr>
+  <tr><th>天気</th><td>地域(府県予報区)を選びます。予報を一度取得すると、細かい区域と気温の地点も選べます。</td></tr>
+  <tr><th>見た目</th><td>書体、強調色、Canopy の背景色と不透明度を選びます。</td></tr>
+  <tr><th>全般</th><td>Windows の起動時に自動で起動するかを選びます。</td></tr>
+</table></div>
+
+<h2 id="modules">モジュール</h2>
+<div class="table-wrap"><table>
+  <tr><th>時計</th><td>4 つの表示から選べます。</td></tr>
+  <tr><th>1週間カレンダー</th><td>日本の祝日に対応。タスクバーには 7 日分か今日の日付だけを出せます。</td></tr>
+  <tr><th>月齢</th><td>月の形、月齢、次の満月までの日数。</td></tr>
+  <tr><th>再生中の曲</th><td>アートワーク、曲名、アーティスト名と、前へ・再生/一時停止・次へ。長い曲名は流して表示します。</td></tr>
+  <tr><th>スペクトラム</th><td>再生中の音の強さを周波数ごとに表示します。マイクは使いません。</td></tr>
+  <tr><th>天気</th><td>気象庁の府県天気予報。今日と明日の天気、最高・最低気温、降水確率。</td></tr>
+  <tr><th>HW モニター</th><td>CPU・メモリ・GPU・NPU の使用率など。</td></tr>
+  <tr><th>ポモドーロ</th><td>集中と休憩のタイマーと、ストップウォッチ。終わったときに通知と音で知らせます(設定でオフにできます)。</td></tr>
+  <tr><th>電力の使用率</th><td>選んだエリアの電力の使用率(電力広域的運営推進機関のデータから計算)。初めはオフ。</td></tr>
+  <tr><th>暑さ指数</th><td>選んだ地点の暑さ指数(環境省熱中症予防情報サイト)。提供は例年 4 月下旬〜10 月下旬。初めはオフ。</td></tr>
+  <tr><th>ネットの速さ</th><td>上りと下りの速さ。通信はしません。初めはオフ。</td></tr>
+  <tr><th>ニキシー管メーター</th><td>ニキシー管に数字を出す飾り。初めはオフ。</td></tr>
+  <tr><th>地震情報</th><td>気象庁の震度速報・震源・震度に関する情報。緊急地震速報ではないので、揺れる前には届きません。選んだ震度以上で通知することもできます(初めは通知しない)。初めはオフ。</td></tr>
+</table></div>
+
+<h2 id="faq">うまくいかないとき</h2>
+<ul>
+  <li><strong>タスクバーに何も出ない:</strong> 設定の「タスクバーに表示する」がオンか、「タスクバー」にチェックの入ったモジュールがあるかを確かめてください。</li>
+  <li><strong>NPU が出ない:</strong> Windows が NPU を認識していないと表示できません。</li>
+  <li><strong>天気が出ない:</strong> 設定の「今すぐ取得」を押してください。インターネットにつながっている必要があります。</li>
+</ul>
+<p>解決しないときは <a href="https://github.com/berukichi/Kotoha-site/issues">GitHub の Issues</a> へどうぞ。</p>
+</main>
+
+<footer class="site-footer"><div class="inner">
+  <span>© 2026 berukichi</span>
+  <a href="./">紹介</a>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="https://github.com/berukichi/Kotoha-site/issues">お問い合わせ</a>
+</div></footer>
+</body>
+</html>

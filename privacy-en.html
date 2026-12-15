@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kotoha Privacy Policy</title>
+<meta name="description" content="Privacy policy for Kotoha">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="">Kotoha</a>
+  <nav><a href="./#en">Home</a><a href="manual.html">User guide (Japanese)</a><a href="privacy-en.html" aria-current="page">Privacy policy</a></nav>
+</div></header>
+
+<main>
+<h1>Privacy policy</h1>
+<!-- Draft: update the date on the day this is published -->
+<p class="date">Last updated: 2026-12-15 ・ <a href="privacy.html">日本語</a></p>
+<p>Kotoha ("the app") shows the clock, the weather, your PC's usage and more on the Windows taskbar.</p>
+
+<h3>Information we collect</h3>
+<p><strong>The app does not collect any personal or other information.</strong> There is no account, and no advertising, analytics or telemetry. The app does not use your location, microphone or camera.</p>
+
+<h3>Network access</h3>
+<p>The app goes online only when the modules below download public data, and only while you have turned the module on and it is shown on the taskbar or in Canopy. While the heat index module is on, the list of its observation points is also downloaded when you open the Settings window, so that you can pick a point; the list is kept on your PC for 30 days. With the heat index module off, opening the Settings window does not go online.</p>
+<div class="table-wrap"><table>
+  <tr><th>Module</th><th>Server</th><th>What is downloaded</th></tr>
+  <tr><td>Weather</td><td>Japan Meteorological Agency, www.data.jma.go.jp</td><td>Prefectural weather forecasts from the JMA XML feed (for the area chosen in Settings)</td></tr>
+  <tr><td>Earthquakes</td><td>Japan Meteorological Agency, www.data.jma.go.jp</td><td>Seismic intensity and hypocenter reports from the JMA XML feed</td></tr>
+  <tr><td>Power grid usage</td><td>OCCTO, web-kohyo.occto.or.jp</td><td>Demand and supply figures published by OCCTO</td></tr>
+  <tr><td>Heat index</td><td>Ministry of the Environment, www.wbgt.env.go.jp</td><td>Heat index (WBGT) estimates and forecasts, and the list of observation points</td></tr>
+</table></div>
+<p>The app sends only ordinary HTTP requests for that data, with its name and version as the User-Agent ("Kotoha/version"). As when you open a web page in a browser, these servers can see your IP address. Downloaded data is cached on your PC and fetched again only when it has changed.</p>
+<p>The network speed module calculates speeds from your network adapters' counters and does not go online.</p>
+
+<h3>Information handled on your PC</h3>
+<p>The following stays on your PC and is never sent anywhere.</p>
+<ul>
+<li>CPU, memory, GPU and NPU usage and related values (read with standard Windows interfaces and, for NVIDIA GPUs, the library included with the driver; not stored)</li>
+<li>The title, artist and artwork of the media that is playing (read from Windows; not stored)</li>
+<li>The level of the sound that is playing, to draw the spectrum (not recorded or stored; the microphone is not used)</li>
+<li>Network adapter counters, to show the network speed (not stored)</li>
+<li>The positions of the taskbar buttons, so that the app doesn't cover them (not stored)</li>
+<li>The app's settings, cached data and log, stored only in the app's data folder and removed when you uninstall the app</li>
+</ul>
+
+<h3>Sharing with third parties</h3>
+<p>The app collects no information, so there is nothing to share with third parties.</p>
+
+<h3>Data sources</h3>
+<p>Weather forecasts and earthquake reports: Japan Meteorological Agency website. Power grid usage: OCCTO. Heat index: Ministry of the Environment heat illness prevention website. Power grid usage and heat index levels are calculated by the app.</p>
+
+<h3>Contact</h3>
+<p>For questions about this policy, please <a href="https://github.com/berukichi/Kotoha-site/issues">open an issue on GitHub</a>.</p>
+
+<h3>Changes</h3>
+<p>If this policy changes, this page will be updated along with the date above.</p>
+</main>
+
+<footer class="site-footer"><div class="inner">
+  <span>© 2026 berukichi</span>
+  <a href="./#en">Home</a>
+  <a href="https://github.com/berukichi/Kotoha-site/issues">Contact</a>
+</div></footer>
+</body>
+</html>
